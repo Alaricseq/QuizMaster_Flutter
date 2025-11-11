@@ -24,13 +24,13 @@ It features smooth animations, gradient backgrounds, instant feedback on answers
 ## 📸 Screenshots
 
 ### 🏠 Start Screen
-<img src="assets/screenshots/start.png" width="300" alt="Start Screen">
+<img src="assets/screenshots/start.png" width="600" alt="Start Screen">
 
 ### ❓ Quiz Screen
-<img src="assets/screenshots/quiz.png" width="300" alt="Quiz Screen">
+<img src="assets/screenshots/quiz.png" width="600" alt="Quiz Screen">
 
 ### 🏁 Result Screen
-<img src="assets/screenshots/result.png" width="300" alt="Result Screen">
+<img src="assets/screenshots/result.png" width="600" alt="Result Screen">
 
 
 ---
