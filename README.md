@@ -2,7 +2,7 @@
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 ![Flutter](https://img.shields.io/badge/Flutter-3.x-blue?logo=flutter)
-![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20iOS-lightgrey
+![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20iOS-lightgrey)
 
 QuizMaster is a colorful, interactive Flutter quiz app that tests your knowledge about Flutter and Dart!  
 It features smooth animations, gradient backgrounds, instant feedback on answers, and a results page that shows your performance and review of each question.
@@ -18,6 +18,20 @@ It features smooth animations, gradient backgrounds, instant feedback on answers
 - 📊 **Result Summary Page** with score and review list  
 - 🔁 **Restart Quiz** option for replay  
 - 🌈 **Smooth UI** using Material 3 and gradient themes  
+
+---
+
+## 📸 Screenshots
+
+### 🏠 Start Screen
+<img src="assets/screenshots/start.png" width="300" alt="Start Screen">
+
+### ❓ Quiz Screen
+<img src="assets/screenshots/quiz.png" width="300" alt="Quiz Screen">
+
+### 🏁 Result Screen
+<img src="assets/screenshots/result.png" width="300" alt="Result Screen">
+
 
 ---
 
